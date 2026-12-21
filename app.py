@@ -60,7 +60,7 @@ try:
     unsafe_allow_html=True
     )
 
-    f'<a target="_blank" style="font-size: 16px; color: #000000;">このサイトはTOBE公式およびShazam公式とは関係ありません。いちファンが収集したデータ一覧です。</a>', 
+    f'このサイトはTOBE公式およびShazam公式とは関係ありません。いちファンが収集したデータ一覧です。', 
 
     # 選択されたスプレッドシートからタブ名の一覧を取得
     artist_list = get_sheet_names(sheet_export_url)
