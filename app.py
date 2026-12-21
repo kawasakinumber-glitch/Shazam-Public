@@ -57,10 +57,11 @@ try:
     # 選択中のスプレッドシートへのリンクを表示
     st.markdown(
     f'<a href="https://docs.google.com/forms/d/1wqwdZ0B4eqG_qNqUpBriP6vnvzBFAHvLHhtSlg6WTK0" target="_blank" style="font-size: 16px; color: #0066cc;">Shazam回数データ情報提供フォームを開く</a>', 
+    ※このサイトはTOBE公式およびShazam公式とは関係ありません。いちファンが収集したデータ一覧です。,
     unsafe_allow_html=True
     )
 
-    ※このサイトはTOBE公式およびShazam公式とは関係ありません。
+
 
     # 選択されたスプレッドシートからタブ名の一覧を取得
     artist_list = get_sheet_names(sheet_export_url)
