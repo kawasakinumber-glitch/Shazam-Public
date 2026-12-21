@@ -60,6 +60,8 @@ try:
     unsafe_allow_html=True
     )
 
+    ※このサイトはTOBE公式およびShazam公式とは関係ありません。
+
     # 選択されたスプレッドシートからタブ名の一覧を取得
     artist_list = get_sheet_names(sheet_export_url)
 
